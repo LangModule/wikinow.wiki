@@ -1,5 +1,3 @@
-# Why WikiNow: From Idea to Published Package
-
 _How we turned Andrej Karpathy's LLM Wiki gist into a production tool -- every design decision, every security lesson, and why the final product looks the way it does._
 
 ---
