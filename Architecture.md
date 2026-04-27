@@ -1,5 +1,3 @@
-# Architecture
-
 How the pieces connect and data flows through the system.
 
 ---
