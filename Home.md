@@ -21,7 +21,7 @@ You collect stuff --> LLM organizes it --> You query it --> Knowledge compounds
 
 ## Pages
 
-1. [[Why WikiNow]] -- The problem, the Karpathy insight, why this exists
+1. [[Why WikiNow: From Idea to Published Package]] -- The problem, the Karpathy insight, why this exists
 2. [[Architecture]] -- Data flow, self-healing sync, schema evolution, package map
 3. [[CLI Commands]] -- All 14 commands with usage
 4. [[MCP Tools]] -- All 21 tools for the host AI
