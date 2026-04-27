@@ -1,5 +1,3 @@
-# Database
-
 WikiNow uses SQLite with FTS5 full-text search. The database is a **disposable cache** over the markdown files -- delete `wikinow.db` and it rebuilds automatically on next access.
 
 ---
