@@ -1,7 +1,7 @@
 **WikiNow**                                                                                                                                                                                   
                                                                                                                                                                                                 
   1. [[Home]]                                                                                                                                                                                   
-  2. [[Why WikiNow]]                                                                                                                                                                            
+  2. [[Why WikiNow: From Idea to Published Package]]                                                                                                                                                                            
   3. [[Architecture]]                                                                                                                                                                           
   4. [[CLI Commands]]                                                                                                                                                                           
   5. [[MCP Tools]]                                                                                                                                                                              
