@@ -1,5 +1,3 @@
-# CLI Commands
-
 WikiNow provides 14 commands via `wn` (or `wikinow`). Built with Typer + Rich for panels, colors, and health bars.
 
 ---
