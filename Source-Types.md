@@ -1,5 +1,3 @@
-# Source Types
-
 WikiNow ingests 7 source types. Each is saved to `raw/` as immutable markdown, then returned to the AI for compilation into wiki pages.
 
 ---
