@@ -1,5 +1,3 @@
-# Configuration
-
 Config file lives at `~/.wikinow/config.yaml`. Created with defaults on first run.
 
 ---
