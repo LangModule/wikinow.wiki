@@ -1,5 +1,3 @@
-# MCP Tools
-
 WikiNow exposes 21 tools via [FastMCP](https://github.com/jlowin/fastmcp). The host AI (Claude Code, Codex, Cursor, Copilot) calls these as native tool calls during conversation.
 
 ---
